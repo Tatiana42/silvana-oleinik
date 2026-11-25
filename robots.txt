@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://psicologasilvanaoleinik.com.br/sitemap.xml
