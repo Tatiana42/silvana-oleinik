@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://psicologasilvanaoleinik.com.br/sitemap.xml
+Sitemap: https://psicologasilvanaoleinik.com/sitemap.xml
